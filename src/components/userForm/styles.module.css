@@ -1,0 +1,81 @@
+.formBlock {
+  width: 100%;
+  max-width: 380px;
+}
+
+.formBlock h2 {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.field {
+  width: 100%;
+  margin-bottom: 18px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+}
+
+input,
+select,
+button {
+  width: 100%;
+  height: 46px;
+  box-sizing: border-box;
+  border-radius: 999px;
+  font-size: 16px;
+}
+
+input,
+select {
+  padding: 8px 12px;
+  border: 1px solid #888;
+}
+select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  padding-right: 44px;
+  cursor: pointer;
+  background-color: #fff;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%23666' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'><polyline points='6 9 12 15 18 9'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+  background-size: 18px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+select:hover {
+  border-color: #666;
+  background-color: #fafafa;
+}
+
+select:focus {
+  outline: none;
+  border-color: #444;
+  box-shadow: 0 0 0 3px rgba(68, 68, 68, 0.12);
+}
+button {
+  margin-top: 14px;
+  border: 1px solid #888;
+  background: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #f0f0f0;
+}
+
+.error {
+  color: red;
+  font-size: 13px;
+  margin-top: 4px;
+}

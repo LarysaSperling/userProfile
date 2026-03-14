@@ -1,0 +1,37 @@
+.user {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.online::before {
+  content: "● ";
+  color: #22c55e;
+}
+
+.offline::before {
+  content: "● ";
+  color: #ef4444;
+}
+
+.online,
+.offline {
+  font-weight: 500;
+}
+
+.user h2 {
+  margin-bottom: 20px;
+}
+
+.user p {
+  font-size: 20px;
+  margin: 8px 0;
+}
+
+
+
+@media (max-width: 480px) {
+
+  .user p {
+    font-size: 18px;
+  }
+
+}
